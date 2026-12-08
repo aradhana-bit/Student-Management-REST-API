@@ -1,15 +1,14 @@
-<h1 align="center">Student Management REST API</h1>
+<div align="center">
 
-<p align="center">
-  A beginner-friendly RESTful API built with Node.js and Express.js to create, retrieve, update and delete student records.
-</p>
+# Student Management REST API
 
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-ES6%2B-yellow?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Node.js-Runtime-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Express.js-4.x-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js">
-  <img src="https://img.shields.io/badge/Postman-API_Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
-</p>
+**A Node.js and Express REST API for creating, retrieving, updating, and deleting student records.**
+
+<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+
+[Repository](https://github.com/aradhana-bit/Student-Management-REST-API) · [GitHub Profile](https://github.com/aradhana-bit)
+
+</div>
 
 ---
 
