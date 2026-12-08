@@ -4,7 +4,7 @@
 
 **A Node.js and Express REST API for creating, retrieving, updating, and deleting student records.**
 
-<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+<img src="https://img.shields.io/badge/STUDENT%20API-16A34A?style=for-the-badge" alt="Student-Management-REST-API theme" />
 
 [Repository](https://github.com/aradhana-bit/Student-Management-REST-API) · [GitHub Profile](https://github.com/aradhana-bit)
 
