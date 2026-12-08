@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="README-BANNER.svg" alt="Student-Management-REST-API — Building ideas into reality" width="100%" />
+
+</div>
+
+<div align="center">
+
 # Student Management REST API
 
 **A Node.js and Express REST API for creating, retrieving, updating, and deleting student records.**
