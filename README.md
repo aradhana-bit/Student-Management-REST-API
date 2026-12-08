@@ -12,7 +12,7 @@
 
 <img src="https://img.shields.io/badge/STUDENT%20API-16A34A?style=for-the-badge" alt="Student-Management-REST-API theme" />
 
-[Repository](https://github.com/aradhana-bit/Student-Management-REST-API) · [GitHub Profile](https://github.com/aradhana-bit)
+**[Live API](https://student-management-rest-api-bpcz.onrender.com)** · [Repository](https://github.com/aradhana-bit/Student-Management-REST-API) · [GitHub Profile](https://github.com/aradhana-bit)
 
 </div>
 
